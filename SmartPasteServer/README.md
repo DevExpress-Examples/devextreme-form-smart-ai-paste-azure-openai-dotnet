@@ -42,26 +42,6 @@ Accepts an OpenAI-compatible chat completion request and returns an OpenAI-compa
     { "role": "system", "content": "You are a helpful assistant..." },
     { "role": "user", "content": "Text: ... Fields: ..." }
   ],
-  "model": "gpt-4o-mini",
-  "max_tokens": 1000,
-  "temperature": 0.7
-}
-```
-
-**Response:**
-
-```json
-{
-  "choices": [
-    {
-      "message": {
-        "role": "assistant",
-        "content": "AmountDue:::$123.00;;;FirstName:::John;;;..."
-      },
-      "finish_reason": "stop",
-      "index": 0
-    }
-  ]
 }
 ```
 
