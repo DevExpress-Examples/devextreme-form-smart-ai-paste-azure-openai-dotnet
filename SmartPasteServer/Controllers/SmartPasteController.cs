@@ -33,8 +33,9 @@ namespace SmartPasteServer.Controllers
 
 			var response = await _chatClient.GetResponseAsync(messages, options, cancellationToken);
 			var content = response.Text ?? string.Empty;
+			var result = new { text = content };
 
-			return Ok(content);
+			return Ok(result);
 		}
 	}
 
