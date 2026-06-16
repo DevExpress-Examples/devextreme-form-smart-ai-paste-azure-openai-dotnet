@@ -6,8 +6,8 @@ $(() => {
         body: JSON.stringify({ messages }),
         signal,
     });
-    const data = await response.text();
-    return data;
+    const data = await response.json();
+    return data.text;
   }
 
   const aiIntegration = new DevExpress.aiIntegration.AIIntegration({
