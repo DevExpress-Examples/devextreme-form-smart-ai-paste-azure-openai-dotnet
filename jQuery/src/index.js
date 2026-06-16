@@ -3,16 +3,11 @@ $(() => {
     const response = await fetch(SMART_PASTE_SERVER_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-            messages,
-            model: 'gpt-4o-mini',
-            max_tokens: 1000,
-            temperature: 0.7,
-        }),
+        body: JSON.stringify({ messages }),
         signal,
     });
-    const data = await response.json();
-    return data.choices[0].message?.content;
+    const data = await response.text();
+    return data;
   }
 
   const aiIntegration = new DevExpress.aiIntegration.AIIntegration({
