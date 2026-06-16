@@ -25,11 +25,7 @@ namespace SmartPasteServer.Controllers
 				m.Content
 			)).ToList();
 
-			var options = new ChatOptions
-			{
-				MaxOutputTokens = 1000,
-				Temperature = 0.7f,
-			};
+			var options = new ChatOptions {};
 
 			var response = await _chatClient.GetResponseAsync(messages, options, cancellationToken);
 			var content = response.Text ?? string.Empty;
