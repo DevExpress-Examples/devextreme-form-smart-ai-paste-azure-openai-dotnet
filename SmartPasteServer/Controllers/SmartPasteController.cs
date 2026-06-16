@@ -27,35 +27,18 @@ namespace SmartPasteServer.Controllers
 
 			var options = new ChatOptions
 			{
-				MaxOutputTokens = request.MaxTokens,
-				Temperature = request.Temperature,
+				MaxOutputTokens = 1000,
+				Temperature = 0.7f,
 			};
 
 			var response = await _chatClient.GetResponseAsync(messages, options, cancellationToken);
 			var content = response.Text ?? string.Empty;
 
-			return Ok(new
-			{
-				choices = new[] {
-					new {
-						message = new {
-							role = "assistant",
-							content
-						},
-						finish_reason = "stop",
-						index = 0
-					}
-				}
-			});
+			return Ok(content);
 		}
 	}
 
-	public record OpenAIRequest(
-		List<OpenAIMessage> Messages,
-		string Model,
-		int MaxTokens,
-		float Temperature
-	);
+	public record OpenAIRequest(List<OpenAIMessage> Messages);
 
 	public record OpenAIMessage(string Role, string Content);
 }
