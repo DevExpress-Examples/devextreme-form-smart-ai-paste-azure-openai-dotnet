@@ -1,32 +1,28 @@
-# jQuery Smart Paste Application with SmartPasteServer Integration
+# jQuery DevExtreme Example
 
-A jQuery application that uses the DevExtreme Form widget with Smart Paste functionality to automatically populate form fields from clipboard text, powered by the .NET SmartPasteServer API and Azure OpenAI.
+For more information about this example check the [Readme](../README.md).
 
-## Quick Start
+## Build and Lint
 
-**Prerequisites:** SmartPasteServer must be running on port 5005
-
-```bash
-# Install dependencies (first time only)
+Install dependencies:
+```sh
 npm install
-
-# Start the application
-npm run start
 ```
 
-## Development
+Start dev server:
+```sh
+npm start
+```
+App URL: http://localhost:5050/src/index.html
 
 Run linter:
 ```sh
 npm run lint
 ```
 
-## Further Help
+## Further help
 
-- jQuery docs: https://api.jquery.com/
-- DevExtreme docs: https://js.devexpress.com/jQuery/Documentation
-- Support: https://supportcenter.devexpress.com/ticket/create
+jQuery docs: [https://api.jquery.com/](https://api.jquery.com/)
+DevExtreme docs: https://js.devexpress.com/jQuery/Documentation
 
-## Related Projects
-
-- **SmartPasteServer** - .NET 9 API backend (port 5005)
+To get more help with DevExtreme, submit a ticket through the [Support Center](https://supportcenter.devexpress.com/ticket/create).
