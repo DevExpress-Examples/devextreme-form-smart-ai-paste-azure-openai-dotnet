@@ -213,7 +213,7 @@ const emailAIOptions = {
     'Do not fill this field if the text contains an invalid email address. A valid email is in the following format: email@example.com',
 };
 
-const zipEditorOptions = { stylingMode, mode: 'text', value: null };
+const zipEditorOptions = { stylingMode, mode: 'text' };
 const zipAIOptions = {
   instruction:
     'If the text does not contain a ZIP, determine the ZIP code from the provided address.',
