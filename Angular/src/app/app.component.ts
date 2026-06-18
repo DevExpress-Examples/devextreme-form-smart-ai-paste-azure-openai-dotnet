@@ -55,7 +55,7 @@ export class AppComponent implements AfterViewInit {
 
   emailAIOptions = { instruction: 'Do not fill this field if the text contains an invalid email address. A valid email is in the following format: email@example.com' };
 
-  zipEditorOptions = { stylingMode: this.stylingMode, mode: 'text' as const, value: null };
+  zipEditorOptions = { stylingMode: this.stylingMode, mode: 'text' as const };
 
   zipAIOptions = { instruction: 'If the text does not contain a ZIP, determine the ZIP code from the provided address.' };
 
