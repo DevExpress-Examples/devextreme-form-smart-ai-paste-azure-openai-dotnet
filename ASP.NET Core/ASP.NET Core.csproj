@@ -45,6 +45,7 @@
   </Target>
 
   <ItemGroup>
+    <PackageReference Include="DevExpress.Data" Version="26.1.2-beta" />
     <PackageReference Include="DevExtreme.AspNet.Core" Version="26.1.2-beta" />
   </ItemGroup>
 
