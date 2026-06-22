@@ -218,7 +218,7 @@ Address:
 
 
 <script>
-    const SMART_PASTE_SERVER_URL = 'http://localhost:5005/api/SmartPaste/GetAIResponse';
+    const SMART_PASTE_SERVER_URL = '/Home/GetAIResponse';
 
     async function getAIResponse(messages, signal) {
         const response = await fetch(SMART_PASTE_SERVER_URL, {
