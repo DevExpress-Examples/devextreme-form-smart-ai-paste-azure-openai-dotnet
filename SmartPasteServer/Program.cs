@@ -35,7 +35,6 @@ builder.Services.AddCors(options => {
 builder.Services
 	.AddControllers()
 	.AddJsonOptions(options => {
-		options.JsonSerializerOptions.PropertyNamingPolicy = JsonNamingPolicy.SnakeCaseLower;
 		options.JsonSerializerOptions.PropertyNameCaseInsensitive = true;
 	});
 
