@@ -19,9 +19,9 @@ public class Program {
             .AddJsonOptions(options => options.JsonSerializerOptions.PropertyNamingPolicy = null);
 
         builder.Services
-        .AddOptions<AzureOpenAIOptions>()
-        .Bind(builder.Configuration.GetSection(AzureOpenAIOptions.SectionName))
-        .ValidateOnStart();
+            .AddOptions<AzureOpenAIOptions>()
+            .Bind(builder.Configuration.GetSection(AzureOpenAIOptions.SectionName))
+            .ValidateOnStart();
 
         builder.Services.AddSingleton<IChatClient>(sp => {
             var opts = sp.GetRequiredService<IOptions<AzureOpenAIOptions>>().Value;
