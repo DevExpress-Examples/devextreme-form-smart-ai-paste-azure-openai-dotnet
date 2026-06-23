@@ -1,11 +1,10 @@
-using ASP_NET_Core.Models;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ASP_NET_Core.Controllers;
 public class HomeController: Controller {
 
     public IActionResult Index() {
-        return View(new SmartPasteFormViewModel { });
+        return View();
     }
 
     [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
