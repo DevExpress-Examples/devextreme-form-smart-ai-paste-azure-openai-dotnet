@@ -1,4 +1,4 @@
-# SmartPasteServer
+# DevExtreme Form - Smart Paste - Azure OpenAI Integration (.NET SmartPasteServer)
 
 SmartPasteServer is an API-only backend that connects [Azure OpenAI](https://azure.microsoft.com/en-us/pricing/details/azure-openai/) with [AI-powered DevExtreme components](https://js.devexpress.com/Documentation/Guide/AI_Features/Overview_of_AI-powered_Features/#AI-powered_DevExtreme_Features).
 

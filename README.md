@@ -3,7 +3,7 @@
 [![](https://img.shields.io/badge/📖_How_to_use_DevExpress_Examples-e9f6fc?style=flat-square)](https://docs.devexpress.com/GeneralInformation/403183)
 [![](https://img.shields.io/badge/💬_Leave_Feedback-feecdd?style=flat-square)](#does-this-example-address-your-development-requirementsobjectives)
 <!-- default badges end -->
-# DevExtreme Form - Smart Paste - Azure OpenAI (.NET) Integration
+# DevExtreme Form - Smart Paste - Azure OpenAI Integration (.NET)
 
 This example integrates the [Smart Paste](https://js.devexpress.com/Demos/WidgetsGallery/Demo/Form/SmartPaste/) capability of [DevExtreme Form](https://js.devexpress.com/Documentation/Guide/UI_Components/Form/Overview/) with [Azure OpenAI](https://azure.microsoft.com/en-us/pricing/details/azure-openai/) using a minimal ASP.NET Web API backend.
 
