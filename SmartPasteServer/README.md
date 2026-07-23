@@ -1,6 +1,6 @@
 # DevExtreme Form - Smart Paste - Azure OpenAI Integration (.NET SmartPasteServer)
 
-SmartPasteServer is an API-only backend that connects [Azure OpenAI](https://azure.microsoft.com/en-us/pricing/details/azure-openai/) with the [Smart Paste](https://js.devexpress.com/Demos/WidgetsGallery/Demo/Form/SmartPaste/) capability of [DevExtreme Form](https://js.devexpress.com/Documentation/Guide/UI_Components/Form/Overview/).
+SmartPasteServer is an API-only backend that connects [Azure OpenAI](https://azure.microsoft.com/en-us/pricing/details/azure-openai/) with the [DevExtreme Form](https://js.devexpress.com/Documentation/Guide/UI_Components/Form/Overview/) [Smart Paste](https://js.devexpress.com/Demos/WidgetsGallery/Demo/Form/SmartPaste/) feature.
 
 ## Features
 
@@ -8,8 +8,8 @@ SmartPasteServer is an API-only backend that connects [Azure OpenAI](https://azu
 - **AI .NET Library Integration** - Uses `Azure.AI.OpenAI` and `Microsoft.Extensions.AI`
 - **AI-powered DevExtreme Component Support** - Compatible with DevExtreme [AIIntegration](https://js.devexpress.com/Documentation/Guide/AI_Features/aiIntegration_Setup/)
 - **Stateless** - No session storage, each request is independent
-- **CORS-Enabled** - Allows cross-origin requests from client applications
-- **HTTP/HTTPS Support** - Runs on HTTP port 5005 and HTTPS port 5006
+- **CORS Enabled** - Allows cross-origin requests from client applications
+- **HTTP/HTTPS Support** - Runs on HTTP port `5005` and HTTPS port `5006`
 
 ## Project Structure
 
