@@ -4,12 +4,12 @@ SmartPasteServer is an API-only backend that connects [Azure OpenAI](https://azu
 
 ## Features
 
-- **API-Only Architecture** - No Views or UI elements
-- **AI .NET Library Integration** - Uses `Azure.AI.OpenAI` and `Microsoft.Extensions.AI`
-- **AI-powered DevExtreme Component Support** - Compatible with DevExtreme [AIIntegration](https://js.devexpress.com/Documentation/Guide/AI_Features/aiIntegration_Setup/)
-- **Stateless** - No session storage, each request is independent
-- **CORS Enabled** - Allows cross-origin requests from client applications
-- **HTTP/HTTPS Support** - Runs on HTTP port `5005` and HTTPS port `5006`
+- **API-Only Architecture**: No Views or UI elements
+- **AI .NET Library Integration**: Uses `Azure.AI.OpenAI` and `Microsoft.Extensions.AI`
+- **AI-powered DevExtreme Component Support**: Compatible with DevExtreme [AIIntegration](https://js.devexpress.com/Documentation/Guide/AI_Features/aiIntegration_Setup/)
+- **Stateless**: No session storage, each request is independent
+- **CORS Enabled**: Allows cross-origin requests from client applications
+- **HTTP/HTTPS Support**: Runs on HTTP port `5005` and HTTPS port `5006`
 
 ## Project Structure
 
