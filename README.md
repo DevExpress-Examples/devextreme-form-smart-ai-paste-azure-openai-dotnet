@@ -9,11 +9,11 @@ This example integrates the [DevExtreme Form](https://js.devexpress.com/Document
 
 ![DevExtreme Form - Smart Paste - Azure OpenAI (.NET) Integration](images/devextreme-form-smart-paste-dotnet.png)
 
-The backend controller ([SmartPasteServer](SmartPasteServer)) handles incoming requests from the UI component and calls Azure OpenAI APIs. The controller returns AI responses to the client app (Angular/React/Vue/jQuery/ASP.NET Core) to update Form fields.
+The backend controller ([SmartPasteServer](SmartPasteServer)) handles incoming requests from the UI component and calls Azure OpenAI APIs. The controller returns AI responses to the client app (Angular/React/Vue/jQuery/ASP.NET Core) and updates Form fields.
 
 ## Run the Server
 
-To run the backend application, follow the instructions in [SmartPasteServer README](SmartPasteServer/README.md).
+To run the backend application, use the following instructions: [SmartPasteServer README](SmartPasteServer/README.md).
 
 ## Files to Review
 
