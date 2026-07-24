@@ -1,15 +1,15 @@
-# SmartPasteServer
+# DevExtreme Form - Smart Paste - Azure OpenAI Integration (.NET SmartPasteServer)
 
-SmartPasteServer is an API-only Web API that acts as a proxy between a DevExtreme `AIIntegration` component and [Azure OpenAI](https://azure.microsoft.com/en-us/pricing/details/azure-openai/). It accepts OpenAI-compatible requests and returns OpenAI-compatible responses.
+SmartPasteServer is an API-only backend that connects [Azure OpenAI](https://azure.microsoft.com/en-us/pricing/details/azure-openai/) with the [DevExtreme Form](https://js.devexpress.com/Documentation/Guide/UI_Components/Form/Overview/) [Smart Paste](https://js.devexpress.com/Demos/WidgetsGallery/Demo/Form/SmartPaste/) feature.
 
 ## Features
 
-- **API-only architecture** - No Views or static files
-- **Azure OpenAI integration** - Uses `Azure.AI.OpenAI` alongside `Microsoft.Extensions.AI`
-- **OpenAI-compatible request/response format** - Compatible with DevExtreme `AIIntegration.sendRequest`
-- **Stateless** - No session storage, each request is independent
-- **CORS enabled** - Allows cross-origin requests from client applications
-- **Port 5005** - Runs on HTTP port 5005 and HTTPS port 5006
+- **API-Only Architecture**: No Views or UI elements
+- **AI .NET Library Integration**: Uses `Azure.AI.OpenAI` and `Microsoft.Extensions.AI`
+- **AI-powered DevExtreme Component Support**: Compatible with DevExtreme [AIIntegration](https://js.devexpress.com/Documentation/Guide/AI_Features/aiIntegration_Setup/)
+- **Stateless**: No session storage, each request is independent
+- **CORS Enabled**: Allows cross-origin requests from client applications
+- **HTTP/HTTPS Support**: Runs on HTTP port `5005` and HTTPS port `5006`
 
 ## Project Structure
 
@@ -71,4 +71,4 @@ The server will start on:
 
 ## CORS Policy
 
-The server allows all HTTP methods and headers for requests from `http://localhost:5050`. This configuration is for development purposes only. For production, restrict allowed origins in `Program.cs` to specific domains.
+The server allows all HTTP methods and headers for requests from `http://localhost:5050`, as configured in [Program.cs](Program.cs#L49). This configuration is for development purposes only - client applications must communicate with `http://localhost:5050` or you must update the CORS policy in `Program.cs` to change allowed origin(s). For production, restrict allowed origins in `Program.cs` to specific domains.

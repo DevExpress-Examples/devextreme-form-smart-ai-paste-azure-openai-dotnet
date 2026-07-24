@@ -3,19 +3,17 @@
 [![](https://img.shields.io/badge/📖_How_to_use_DevExpress_Examples-e9f6fc?style=flat-square)](https://docs.devexpress.com/GeneralInformation/403183)
 [![](https://img.shields.io/badge/💬_Leave_Feedback-feecdd?style=flat-square)](#does-this-example-address-your-development-requirementsobjectives)
 <!-- default badges end -->
-# DevExtreme Examples Template
+# DevExtreme Form - Smart Paste - Azure OpenAI Integration (.NET)
 
-This is the repository template for creating new examples. 
+This example integrates the [DevExtreme Form](https://js.devexpress.com/Documentation/Guide/UI_Components/Form/Overview/) [Smart Paste](https://js.devexpress.com/Demos/WidgetsGallery/Demo/Form/SmartPaste/) feature with [Azure OpenAI](https://azure.microsoft.com/en-us/pricing/details/azure-openai/) using a minimal ASP.NET Web API backend.
 
-![Example image](images/image-template.png)
+![DevExtreme Form - Smart Paste - Azure OpenAI (.NET) Integration](images/devextreme-form-smart-paste-dotnet.png)
 
-Use **DevExtreme _Product_ - _Task_** template for a title. 
+The backend controller ([SmartPasteServer](SmartPasteServer)) handles incoming requests from the UI component and calls Azure OpenAI APIs. The controller returns AI responses to the client app (Angular/React/Vue/jQuery/ASP.NET Core) and updates Form fields.
 
-Describe the solved task in this section.
+## Run the Server
 
-Put a screenshot/gif that illustrates the result here.
-
-Then, add implementation details (steps, code snippets, and other technical information in a free form), or add a link to an existing document with implementation details. 
+To run the backend application, use the following instructions: [SmartPasteServer README](SmartPasteServer/README.md).
 
 ## Files to Review
 
@@ -35,15 +33,15 @@ Then, add implementation details (steps, code snippets, and other technical info
 
 ## Documentation
 
-- link
-- link
-- ...
+- [DevExtreme Form Overview](https://js.devexpress.com/Documentation/Guide/UI_Components/Form/Overview/)
+- [DevExtreme Form API Reference](https://js.devexpress.com/Documentation/ApiReference/UI_Components/dxForm/)
+- [DevExtreme Form smartPaste(text) Method](https://js.devexpress.com/Documentation/ApiReference/UI_Components/dxForm/Methods/#smartPastetext)
 
 ## More Examples
 
-- link
-- link
-- ...
+- [DevExtreme Form - Smart Paste Demo](https://js.devexpress.com/Demos/WidgetsGallery/Demo/Form/SmartPaste/)
+- [DevExtreme Chat - Azure OpenAI (.NET) Integration](https://github.com/DevExpress-Examples/devextreme-chat-ai-integration-azure-openai-dotnet)
+
 <!-- feedback -->
 ## Does This Example Address Your Development Requirements/Objectives?
 
