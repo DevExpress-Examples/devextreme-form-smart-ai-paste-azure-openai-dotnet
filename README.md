@@ -25,7 +25,7 @@ To run the backend application, use the following instructions: [SmartPasteServe
     - [App.tsx](React/src/App.tsx)
 - **Vue**
     - [App.vue](Vue/src/App.vue)
-    - [Home.vue](Vue/src/components/HomeContent.vue)
+    - [FormContent.vue](Vue/src/components/FormContent.vue)
 - **jQuery**
     - [index.html](jQuery/src/index.html)
     - [index.js](jQuery/src/index.js)
