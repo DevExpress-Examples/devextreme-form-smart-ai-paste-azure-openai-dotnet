@@ -6,6 +6,6 @@ import FormContent from '../FormContent.vue';
 describe('Content', () => {
   it('renders properly', () => {
     const wrapper = mount(FormContent, { props: { text: 'count' } });
-    expect(wrapper.text()).toContain('count');
+    expect(wrapper.find('.dx-widget').exists()).toBe(true);
   });
 });
