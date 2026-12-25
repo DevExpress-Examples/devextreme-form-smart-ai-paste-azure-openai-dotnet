@@ -24,7 +24,7 @@
     "@angular/router": "^22.3.4",
     "devextreme": "26.2.3",
     "devextreme-angular": "26.2.3",
-    "openai": "^4.35.0",
+    "openai": "^6.49.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
   },
