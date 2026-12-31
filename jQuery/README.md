@@ -29,4 +29,4 @@ npm run lint
 
 ## Related Projects
 
-- **SmartPasteServer** - .NET 9 API backend (port 5005)
+- **SmartPasteServer** - .NET 10 API backend (port 5005)
